@@ -1,0 +1,12 @@
+name: project3report
+channels:
+- conda-forge
+- bioconda
+
+dependencies:
+- ipykernel=6.30.1
+- matplotlib=3.10.6
+- pandas=2.2.2
+- matplotlib-venn
+- pyranges
+- numpy
